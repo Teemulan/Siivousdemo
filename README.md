@@ -77,7 +77,6 @@ tai taustapalvelinta.
 - script.js - Sovelluksen toimintalogiikka
 - README.md - Projektin dokumentaatio
 
-## Käyttöohjeet
 
 ## Käyttöohjeet
 
