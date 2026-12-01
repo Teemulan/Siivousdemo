@@ -60,15 +60,29 @@ tilanteesta ja jättää työvuoron avoimeksi.
 
 ## Teknologiavalintojen perustelut
 
-Projekti toteutettiin ilman ulkoisia kirjastoja
-tai sovelluskehyksiä.
+Toteutuksessa käytettiin HTML:ää, CSS:ää ja
+JavaScriptiä ilman ulkoisia kirjastoja tai
+sovelluskehyksiä.
 
-Tavoitteena oli pitää toteutus yksinkertaisena,
-helposti ymmärrettävänä ja ylläpidettävänä.
+Tavoitteena oli rakentaa kevyt, helposti
+ymmärrettävä ja selaimessa toimiva minidemo.
 
-LocalStorage mahdollistaa demotietojen
-säilyttämisen ilman erillistä tietokantaa
-tai taustapalvelinta.
+LocalStorage valittiin tietojen tallentamiseen,
+koska se mahdollistaa tietojen säilymisen ilman
+erillistä tietokantaa tai taustapalvelinta.
+
+Sijaisten valinnassa hyödynnetään työntekijöiden
+poissaolotietoja ja olemassa olevia työvuoroja.
+Näin vältetään päällekkäiset työvuorot ja
+poissaolevien työntekijöiden valitseminen.
+
+Git mahdollistaa muutosten versionhallinnan,
+ja GitHub toimii lähdekoodin jakelukanavana.
+
+GitHub Pages valittiin julkaisualustaksi,
+jotta sovellusta voi kokeilla suoraan selaimessa
+ilman asennuksia tai kirjautumista.
+
 
 ## Projektin rakenne
 
@@ -86,27 +100,59 @@ tai kirjautumista.
 
 Avaa SiistiVuoro-demo tästä: https://teemulan.github.io/Siivousdemo/
 
+## Testaus
 
-## Testattavat tilanteet
+Sovellusta testattiin manuaalisesti selaimessa
+sekä normaalien työnkulkujen että
+poikkeustilanteiden osalta.
 
-- Uuden työvuoron lisääminen
-- Päällekkäiset työvuorot
-- Virheelliset työajat
-- Työntekijän poissaolo
-- Sijaisen valitseminen
-- Tilanne, jossa vapaita sijaisia ei ole
-- Tietojen säilyminen selaimen päivityksessä
-- Demotietojen palauttaminen
+| Testattava toiminnallisuus | Tulos |
+| --- | --- |
+| Uuden työvuoron lisääminen | Hyväksytty |
+| Päällekkäisen työvuoron estäminen | Hyväksytty |
+| Virheellisen työajan estäminen | Hyväksytty |
+| Työntekijän poissaolon merkitseminen | Hyväksytty |
+| Avoimien työvuorojen päivittyminen | Hyväksytty |
+| Vapaiden sijaisten ehdottaminen | Hyväksytty |
+| Sijaisen vahvistaminen | Hyväksytty |
+| Tilanne, jossa vapaita sijaisia ei ole | Hyväksytty |
+| Poissaolon poistaminen | Hyväksytty |
+| Tietojen säilyminen selaimen päivityksessä | Hyväksytty |
+| Demotietojen palauttaminen | Hyväksytty |
 
-## Toteutuksen rajaukset
+Testauksen tavoitteena oli varmistaa, että
+sovelluksen keskeiset työnkulut toimivat
+ja virheelliset työvuorot estetään.
+
+Testaus toteutettiin manuaalisesti.
+Projekti ei sisällä automatisoituja testejä.
+
+
+## Toteutuksen rajaukset ja keskeneräiset asiat
+
+Minidemon toteutuksessa keskityttiin päivittäiseen
+työvuorojen hallintaan ja äkillisten poissaolojen
+käsittelyyn.
+
+Toteutuksen keskeiset rajaukset:
 
 - Sovellus käsittelee yhden päivän työvuoroja.
 - Poissaolo koskee koko päivää.
-- Sovellus ei sisällä käyttäjätunnuksia.
-- Sovellus ei sisällä erillistä tietokantaa.
-- Siirtymäaikoja ei huomioida.
-- Työntekijöiden osaamisvaatimuksia ei huomioida.
+- Työvuoroja ei voi muokata tai poistaa yksitellen.
+- Sovellus ei sisällä käyttäjähallintaa.
+- Tiedot tallennetaan paikallisesti selaimeen.
+- Tietoja ei synkronoida eri käyttäjien välillä.
+- Siirtymäaikoja ja osaamisvaatimuksia ei huomioida.
 - Työaikalainsäädännön rajoituksia ei tarkisteta.
+- Poissaolon poistaminen ei automaattisesti palauta
+  työvuoroja alkuperäiselle työntekijälle.
+
+Rajaukset ovat tietoisia valintoja, joiden avulla
+toteutus on pidetty minidemon laajuuteen sopivana.
+
+Sovellus on tarkoitettu ratkaisun havainnollistamiseen,
+ei sellaisenaan tuotantokäyttöön.
+
 
 ## Jatkokehitysideoita
 
@@ -131,7 +177,7 @@ yritysjärjestelmiin.
 
 ## Ajankäyttö
 
-Projektin toteutukseen käytetty aika: 2h 45min
+Projektin toteutukseen käytetty aika: 3h
 
 ## Tekijä
 
