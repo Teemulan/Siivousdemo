@@ -135,8 +135,8 @@ yritysjärjestelmiin.
 
 ## Ajankäyttö
 
-Projektin toteutukseen käytetty aika: [täydennä]
+Projektin toteutukseen käytetty aika: 2h 45min
 
 ## Tekijä
 
-[täydennä oma nimesi]
+Teemu Anttila
