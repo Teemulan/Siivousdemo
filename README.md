@@ -79,17 +79,14 @@ tai taustapalvelinta.
 
 ## Käyttöohjeet
 
-Sovelluksen voi käynnistää avaamalla
-index.html-tiedoston selaimessa.
+## Käyttöohjeet
 
-Kehitysympäristössä voi käyttää myös
-VS Coden Live Server -laajennusta.
+Sovellus on julkaistu GitHub Pagesissa, ja sitä
+voi käyttää suoraan selaimessa ilman asennuksia
+tai kirjautumista.
 
-Sovellus sisältää valmiiksi kuvitteellisia
-työntekijöitä ja työvuoroja.
+Avaa SiistiVuoro-demo tästä: https://teemulan.github.io/Siivousdemo/
 
-Palauta demotiedot -painikkeella sovelluksen
-voi palauttaa alkuperäiseen tilanteeseen.
 
 ## Testattavat tilanteet
 
