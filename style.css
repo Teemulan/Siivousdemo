@@ -1,0 +1,235 @@
+
+/* Sivuston yleiset asetukset */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f5;
+    color: #263238;
+    line-height: 1.5;
+}
+
+/* Yläpalkki */
+
+header {
+    background-color: #174e50;
+    color: white;
+    padding: 25px 40px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    margin: 5px 0 15px;
+    color: #d1e8e6;
+}
+
+header span {
+    background-color: #367779;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* Sivun pääsisältö */
+
+main {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 24px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    overflow-x: auto;
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 21px;
+}
+
+/* Päivän yhteenvetokortit */
+
+.summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.summary div {
+    background-color: #f5f8f8;
+    border: 1px solid #e0e7e7;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.summary h3 {
+    margin: 0;
+    font-size: 15px;
+    color: #607477;
+}
+
+.summary p {
+    margin: 10px 0 0;
+    font-size: 36px;
+    font-weight: bold;
+}
+
+#total-shifts {
+    color: #267779;
+}
+
+#assigned-shifts {
+    color: #24966d;
+}
+
+#open-shifts {
+    color: #d97706;
+}
+
+/* Työvuorotaulukko */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+th {
+    background-color: #f0f5f5;
+    color: #456063;
+    font-size: 14px;
+}
+
+tbody tr:hover {
+    background-color: #f8fafb;
+}
+
+/* Lomake */
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 20px;
+}
+
+form label {
+    font-size: 14px;
+    font-weight: bold;
+    align-self: center;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5d5;
+    border-radius: 6px;
+    background-color: white;
+    font-size: 14px;
+}
+
+input:focus, select:focus {
+    outline: 2px solid #267779;
+    outline-offset: 1px;
+}
+
+/* Painikkeet */
+
+button {
+    background-color: #267779;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 16px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #174e50;
+}
+
+button:disabled {
+    background-color: #a0a0a0;
+    cursor: not-allowed;
+}
+
+form button {
+    grid-column: 1 / -1;
+    margin-top: 10px;
+}
+
+table button {
+    background-color: #fff3e0;
+    color: #a65c00;
+}
+
+table button:hover {
+    background-color: #ffe0b2;
+}
+
+/* Poikkeustilanteet */
+
+#alerts {
+    background-color: #f5f8f8;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+#alerts p {
+    margin: 0;
+}
+
+/* Alatunniste */
+
+footer {
+    text-align: center;
+    color: #708080;
+    font-size: 13px;
+    padding: 20px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* Mobiilinäkymä */
+
+@media (max-width: 700px) {
+    header {
+        padding: 20px;
+    }
+
+    .summary {
+        grid-template-columns: 1fr;
+    }
+
+    form {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    table {
+        min-width: 650px;
+    }
+}
