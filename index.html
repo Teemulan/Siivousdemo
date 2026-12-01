@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SiistiVuoro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>SiistiVuoro</h1>
+        <p>Siivousyrityksen työnjohdon työkalu</p>
+        <span>Demoympäristö</span>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Päivän tilanne</h2>
+
+            <div class="summary">
+                <div>
+                    <h3>Työvuorot</h3>
+                    <p id="total-shifts">3</p>
+                </div>
+
+                <div>
+                    <h3>Miehitetyt vuorot</h3>
+                    <p id="assigned-shifts">3</p>
+                </div>
+
+                <div>
+                    <h3>Avoimet vuorot</h3>
+                    <p id="open-shifts">0</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Päivän työvuorot</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Siivouskohde</th>
+                        <th>Työntekijä</th>
+                        <th>Alkaa</th>
+                        <th>Päättyy</th>
+                        <th>Tila</th>
+                        <th>Toiminnot</th>
+                    </tr>
+                </thead>
+
+                <tbody id="shift-list">
+                    <tr>
+                        <td>Toimisto A</td>
+                        <td>Anna</td>
+                        <td>06:00</td>
+                        <td>10:00</td>
+                        <td>Miehitetty</td>
+                        <td><button>Merkitse poissaolo</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>Kauppakeskus B</td>
+                        <td>Mikko</td>
+                        <td>08:00</td>
+                        <td>12:00</td>
+                        <td>Miehitetty</td>
+                        <td><button>Merkitse poissaolo</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>Koulu C</td>
+                        <td>Laura</td>
+                        <td>12:00</td>
+                        <td>16:00</td>
+                        <td>Miehitetty</td>
+                        <td><button>Merkitse poissaolo</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Lisää työvuoro</h2>
+
+            <form id="shift-form">
+
+                <label for="location">Siivouskohde</label>
+                <input type="text" id="location" required>
+
+                <label for="employee">Työntekijä</label>
+                <select id="employee" required>
+                    <option value="">Valitse työntekijä</option>
+                    <option value="Anna">Anna</option>
+                    <option value="Mikko">Mikko</option>
+                    <option value="Laura">Laura</option>
+                    <option value="Emma">Emma</option>
+                    <option value="Joonas">Joonas</option>
+                </select>
+
+                <label for="start-time">Aloitusaika</label>
+                <input type="time" id="start-time" required>
+
+                <label for="end-time">Lopetusaika</label>
+                <input type="time" id="end-time" required>
+
+                <button type="submit">Lisää työvuoro</button>
+
+            </form>
+        </section>
+
+        <section>
+            <h2>Poikkeustilanteet</h2>
+            <div id="alerts">
+                <p>Ei avoimia poikkeustilanteita.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>SiistiVuoro – Minidemo</p>
+        <p>Kaikki esimerkkitiedot ovat kuvitteellisia.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
