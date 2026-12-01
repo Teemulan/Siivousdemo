@@ -1,5 +1,5 @@
 
-/* Sivuston yleiset asetukset */
+/* Yleiset asetukset */
 
 * {
     box-sizing: border-box;
@@ -38,7 +38,7 @@ header span {
     font-size: 12px;
 }
 
-/* Sivun pääsisältö */
+/* Pääsisältö */
 
 main {
     max-width: 1200px;
@@ -60,7 +60,7 @@ h2 {
     font-size: 21px;
 }
 
-/* Päivän yhteenvetokortit */
+/* Yhteenvetokortit */
 
 .summary {
     display: grid;
@@ -122,6 +122,37 @@ tbody tr:hover {
     background-color: #f8fafb;
 }
 
+.open-row {
+    background-color: #fff8eb;
+}
+
+/* Tilamerkinnät */
+
+.status-assigned,
+.status-open,
+.status-absent {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.status-assigned {
+    background-color: #e2f5e9;
+    color: #247345;
+}
+
+.status-open {
+    background-color: #fff0d6;
+    color: #a65c00;
+}
+
+.status-absent {
+    background-color: #fde8e8;
+    color: #b91c1c;
+}
+
 /* Lomake */
 
 form {
@@ -160,6 +191,7 @@ button {
     padding: 10px 16px;
     font-size: 14px;
     cursor: pointer;
+    transition: background-color 0.2s;
 }
 
 button:hover {
@@ -167,7 +199,8 @@ button:hover {
 }
 
 button:disabled {
-    background-color: #a0a0a0;
+    background-color: #e5e7eb;
+    color: #777;
     cursor: not-allowed;
 }
 
@@ -176,13 +209,35 @@ form button {
     margin-top: 10px;
 }
 
-table button {
+table button:not(:disabled) {
     background-color: #fff3e0;
     color: #a65c00;
 }
 
-table button:hover {
+table button:not(:disabled):hover {
     background-color: #ffe0b2;
+}
+
+/* Ilmoitukset */
+
+#message:empty {
+    display: none;
+}
+
+#message {
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 0;
+}
+
+.success-message {
+    background-color: #e2f5e9;
+    color: #247345;
+}
+
+.error-message {
+    background-color: #fde8e8;
+    color: #b91c1c;
 }
 
 /* Poikkeustilanteet */
@@ -195,6 +250,76 @@ table button:hover {
 
 #alerts p {
     margin: 0;
+}
+
+.alert-card {
+    background-color: #fff8eb;
+    border-left: 4px solid #d97706;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+.alert-card:last-child {
+    margin-bottom: 0;
+}
+
+.alert-card h3 {
+    margin: 0 0 10px;
+    color: #a65c00;
+}
+
+.alert-card label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.alert-card select {
+    margin: 8px 0 10px;
+}
+
+.alert-card button {
+    width: 100%;
+}
+
+.warning {
+    color: #c62828;
+    font-weight: bold;
+    padding-top: 10px;
+}
+
+/* Työntekijöiden tilanne */
+
+.employee-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 15px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.employee-card:last-child {
+    border-bottom: none;
+}
+
+.employee-name {
+    font-weight: bold;
+}
+
+/* Demotietojen palautus */
+
+.reset-button {
+    background-color: #f0f4f5;
+    color: #456063;
+    border: 1px solid #cbd5d5;
+}
+
+.reset-button:hover {
+    background-color: #dce5e5;
 }
 
 /* Alatunniste */
